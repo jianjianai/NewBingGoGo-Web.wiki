@@ -4,28 +4,28 @@
 ~~~
 https://github.com/jianjianai/NewBingGoGo-Web
 ~~~
-![](/images/19.png)
+![](/img/19.png)
 
 之后打开这个网站
 ~~~
 https://railway.app/
 ~~~
-![](/images/20.png)
-![](/images/21.png)
+![](/img/20.png)
+![](/img/21.png)
 
 找到刚才Fork的仓库
-![](/images/22.png)
-![](/images/23.png)
-![](/images/24.png)
+![](/img/22.png)
+![](/img/23.png)
+![](/img/24.png)
 
 添加环境变量
 ~~~
 PORT    80
 ~~~
-![](/images/25.png)
+![](/img/25.png)
 
 创建链接
-![](/images/26.png)
+![](/img/26.png)
 
 这个链接就是魔法链接啦！
-![](/images/27.png)
+![](/img/27.png)
