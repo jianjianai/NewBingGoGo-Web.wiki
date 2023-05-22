@@ -17,7 +17,7 @@ https://replit.com/
 ~~~
 https://github.com/jianjianai/NewBingGoGo-Web
 ~~~
-点击```Import from GitHub```
+点击```Import from GitHub``` 注意:***语言要选择java***
 
 ![39](https://github.com/jianjianai/NewBingGoGo-Web/assets/59829816/6ce1fc6f-8df0-45ef-8509-ddc8fad679e2)
 
