@@ -1,7 +1,7 @@
 # gitpod创建魔法链接
 打开这个链接，耐心等待加载。如果没登录会让你登录。
 ~~~
-https://github.com/jianjianai/NewBingGoGo-Web
+https://gitpod.io/new/#github.com/jianjianai/NewBingGoGo-Web
 ~~~
 
 加载完之后，来到这个页面。实际上这是一个在线IDE。可以运行魔法链接服务。
